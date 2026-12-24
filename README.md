@@ -27,10 +27,10 @@ On a loopback connection, the fixed extension ID and the embedded public key tel
 ### 1. Install `zenpie-browser`
 
 ```bash
-cargo install --git https://github.com/ZenAppDev/zenpie-plugins zenpie-browser
+cargo install --git https://github.com/ZenAppDev/zenpie-browser zenpie-browser
 ```
 
-From a local checkout, use `cargo install --path servers/zenpie-browser` instead.
+From a local checkout, use `cargo install --path .` instead.
 
 ### 2. Unpack and load the Chromium extension
 
